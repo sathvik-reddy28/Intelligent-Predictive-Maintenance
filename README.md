@@ -1,5 +1,7 @@
 # Intelligent Predictive Maintenance
 
+**Live demo:** [Try the web app](https://intelligent-predictive-maintenance-9drxqmxfejpcaykytuqmpk.streamlit.app)
+
 ## Overview
 
 This project explores predictive maintenance using the AI4I 2020 Predictive Maintenance dataset. It combines exploratory data analysis, supervised machine learning, model explainability, failure-mode analysis, and unsupervised anomaly detection.
