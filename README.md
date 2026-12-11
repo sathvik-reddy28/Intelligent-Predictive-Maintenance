@@ -10,7 +10,8 @@ This project explores predictive maintenance using the AI4I 2020 Predictive Main
 - `notebooks/data_understanding.ipynb` — Data exploration and quality checks
 - `notebooks/predictive_maintenance.ipynb` — Model training, evaluation, SHAP analysis, failure-mode analysis, and anomaly detection
 - `results/` — Saved SHAP visualizations
-- `src/` — Source-code directory
+- `train.py` — Rebuilds and saves the final model
+- `app.py` — Streamlit web app
 - `requirements.txt` — Python dependencies
 
 ## Methods
@@ -49,6 +50,14 @@ Isolation Forest flagged 2,206 of 10,000 observations as anomalous.
 | F1-score | 0.182 |
 
 These metrics measure agreement between anomaly flags and recorded failure labels. Anomalies represent unusual operating patterns and are not necessarily machine failures.
+
+## Run the app
+
+```bash
+pip install -r requirements.txt
+python train.py
+streamlit run app.py
+```
 
 ## Notes
 
